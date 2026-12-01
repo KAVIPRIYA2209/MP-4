@@ -6,6 +6,5 @@
 #ouput
 
 
-<img width="1205" height="832" alt="image" src="https://github.com/user-attachments/assets/2c60204d-33e8-4687-8eff-2aabc5d820fe" />
-
+<img width="966" height="692" alt="Screenshot 2026-12-01 230542" src="https://github.com/user-attachments/assets/febe626f-2de5-479b-99ac-df45058a9a2f" />
 
